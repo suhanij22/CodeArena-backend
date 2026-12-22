@@ -1,4 +1,4 @@
-# 🚀 LeetCode Clone - Backend
+# 🚀 CodeArena - Backend
 
 A robust backend for an online coding platform inspired by **LeetCode**, built using **Node.js**, **Express.js**, **MongoDB**, and **Redis**. The backend provides secure authentication, problem management, code execution, submission tracking, AI integration, and REST APIs for the frontend.
 

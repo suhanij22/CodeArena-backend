@@ -1,14 +1,7 @@
-
-
 const { createClient } = require("redis");
 
 const redisClient = createClient({
-    username: "default",
-    password: process.env.REDIS_PW,
-    socket: {
-        host: "dramatic-show-verse-33461.db.redis.io",
-        port: 12583,
-    },
+    url: process.env.REDIS_URL,
 });
 
 redisClient.on("error", (err) => {
@@ -16,4 +9,3 @@ redisClient.on("error", (err) => {
 });
 
 module.exports = redisClient;
- 
